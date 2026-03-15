@@ -43,6 +43,7 @@
             btnThoat = new Button();
             btnTimKiem = new Button();
             btnXuat = new Button();
+            btnNhap = new Button();
             groupBox2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)dataGridView).BeginInit();
             SuspendLayout();
@@ -111,7 +112,7 @@
             // 
             // btnLapHoaDon
             // 
-            btnLapHoaDon.Location = new Point(12, 415);
+            btnLapHoaDon.Location = new Point(35, 414);
             btnLapHoaDon.Name = "btnLapHoaDon";
             btnLapHoaDon.Size = new Size(144, 29);
             btnLapHoaDon.TabIndex = 3;
@@ -121,7 +122,7 @@
             // 
             // btnInHoaDon
             // 
-            btnInHoaDon.Location = new Point(180, 415);
+            btnInHoaDon.Location = new Point(185, 414);
             btnInHoaDon.Name = "btnInHoaDon";
             btnInHoaDon.Size = new Size(108, 29);
             btnInHoaDon.TabIndex = 4;
@@ -131,7 +132,7 @@
             // 
             // btnSua
             // 
-            btnSua.Location = new Point(316, 415);
+            btnSua.Location = new Point(299, 414);
             btnSua.Name = "btnSua";
             btnSua.Size = new Size(91, 29);
             btnSua.TabIndex = 5;
@@ -141,7 +142,7 @@
             // 
             // btnXoa
             // 
-            btnXoa.Location = new Point(434, 415);
+            btnXoa.Location = new Point(396, 414);
             btnXoa.Name = "btnXoa";
             btnXoa.Size = new Size(91, 29);
             btnXoa.TabIndex = 6;
@@ -151,7 +152,7 @@
             // 
             // btnThoat
             // 
-            btnThoat.Location = new Point(554, 415);
+            btnThoat.Location = new Point(493, 414);
             btnThoat.Name = "btnThoat";
             btnThoat.Size = new Size(91, 29);
             btnThoat.TabIndex = 7;
@@ -161,7 +162,7 @@
             // 
             // btnTimKiem
             // 
-            btnTimKiem.Location = new Point(675, 415);
+            btnTimKiem.Location = new Point(590, 414);
             btnTimKiem.Name = "btnTimKiem";
             btnTimKiem.Size = new Size(91, 29);
             btnTimKiem.TabIndex = 8;
@@ -170,18 +171,30 @@
             // 
             // btnXuat
             // 
-            btnXuat.Location = new Point(789, 415);
+            btnXuat.Location = new Point(768, 414);
             btnXuat.Name = "btnXuat";
             btnXuat.Size = new Size(91, 29);
             btnXuat.TabIndex = 9;
             btnXuat.Text = "Xuất Excel...";
             btnXuat.UseVisualStyleBackColor = true;
+            btnXuat.Click += btnXuat_Click;
+            // 
+            // btnNhap
+            // 
+            btnNhap.Location = new Point(687, 414);
+            btnNhap.Name = "btnNhap";
+            btnNhap.Size = new Size(75, 29);
+            btnNhap.TabIndex = 10;
+            btnNhap.Text = "Nhập...";
+            btnNhap.UseVisualStyleBackColor = true;
+            btnNhap.Click += btnNhap_Click;
             // 
             // frmHoaDon
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(892, 465);
+            ClientSize = new Size(895, 465);
+            Controls.Add(btnNhap);
             Controls.Add(btnXuat);
             Controls.Add(btnTimKiem);
             Controls.Add(btnThoat);
@@ -216,5 +229,6 @@
         private Button btnThoat;
         private Button btnTimKiem;
         private Button btnXuat;
+        private Button btnNhap;
     }
 }

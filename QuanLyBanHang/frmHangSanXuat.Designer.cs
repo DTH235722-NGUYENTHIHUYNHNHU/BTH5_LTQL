@@ -33,6 +33,8 @@
             ID = new DataGridViewTextBoxColumn();
             TenHangSanXuat = new DataGridViewTextBoxColumn();
             groupBox1 = new GroupBox();
+            btnXuat = new Button();
+            btnNhap = new Button();
             btnThoat = new Button();
             btnHuyBo = new Button();
             btnLuu = new Button();
@@ -88,6 +90,8 @@
             // 
             // groupBox1
             // 
+            groupBox1.Controls.Add(btnXuat);
+            groupBox1.Controls.Add(btnNhap);
             groupBox1.Controls.Add(btnThoat);
             groupBox1.Controls.Add(btnHuyBo);
             groupBox1.Controls.Add(btnLuu);
@@ -104,9 +108,29 @@
             groupBox1.TabStop = false;
             groupBox1.Text = "Thông tin hãng sản phẩm";
             // 
+            // btnXuat
+            // 
+            btnXuat.Location = new Point(663, 78);
+            btnXuat.Name = "btnXuat";
+            btnXuat.Size = new Size(75, 29);
+            btnXuat.TabIndex = 9;
+            btnXuat.Text = "Xuất...";
+            btnXuat.UseVisualStyleBackColor = true;
+            btnXuat.Click += btnXuat_Click;
+            // 
+            // btnNhap
+            // 
+            btnNhap.Location = new Point(559, 78);
+            btnNhap.Name = "btnNhap";
+            btnNhap.Size = new Size(75, 29);
+            btnNhap.TabIndex = 8;
+            btnNhap.Text = "Nhập...";
+            btnNhap.UseVisualStyleBackColor = true;
+            btnNhap.Click += btnNhap_Click;
+            // 
             // btnThoat
             // 
-            btnThoat.Location = new Point(773, 78);
+            btnThoat.Location = new Point(767, 78);
             btnThoat.Name = "btnThoat";
             btnThoat.Size = new Size(75, 29);
             btnThoat.TabIndex = 7;
@@ -116,7 +140,7 @@
             // 
             // btnHuyBo
             // 
-            btnHuyBo.Location = new Point(662, 78);
+            btnHuyBo.Location = new Point(449, 78);
             btnHuyBo.Name = "btnHuyBo";
             btnHuyBo.Size = new Size(75, 29);
             btnHuyBo.TabIndex = 6;
@@ -127,7 +151,7 @@
             // btnLuu
             // 
             btnLuu.ForeColor = Color.Blue;
-            btnLuu.Location = new Point(541, 78);
+            btnLuu.Location = new Point(339, 78);
             btnLuu.Name = "btnLuu";
             btnLuu.Size = new Size(75, 29);
             btnLuu.TabIndex = 5;
@@ -138,7 +162,7 @@
             // btnXoa
             // 
             btnXoa.ForeColor = Color.Red;
-            btnXoa.Location = new Point(425, 78);
+            btnXoa.Location = new Point(233, 78);
             btnXoa.Name = "btnXoa";
             btnXoa.Size = new Size(75, 29);
             btnXoa.TabIndex = 4;
@@ -148,7 +172,7 @@
             // 
             // btnSua
             // 
-            btnSua.Location = new Point(310, 78);
+            btnSua.Location = new Point(126, 78);
             btnSua.Name = "btnSua";
             btnSua.Size = new Size(75, 29);
             btnSua.TabIndex = 3;
@@ -158,7 +182,7 @@
             // 
             // btnThem
             // 
-            btnThem.Location = new Point(189, 78);
+            btnThem.Location = new Point(22, 78);
             btnThem.Name = "btnThem";
             btnThem.Size = new Size(75, 29);
             btnThem.TabIndex = 2;
@@ -213,5 +237,7 @@
         private Button btnThem;
         private TextBox txtTenHangSanXuat;
         private Label label1;
+        private Button btnXuat;
+        private Button btnNhap;
     }
 }
